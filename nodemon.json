@@ -1,0 +1,22 @@
+{
+  "watch": [
+    "nuxt.config.ts",
+    "app.vue",
+    "pages/**/*",
+    "components/**/*",
+    "layouts/**/*",
+    "plugins/**/*",
+    "middleware/**/*",
+    "composables/**/*",
+    "server/**/*",
+    "utils/**/*"
+  ],
+  "ext": "js,ts,vue,json",
+  "ignore": [
+    ".nuxt",
+    "node_modules",
+    "dist",
+    ".output"
+  ],
+  "exec": "nuxt dev"
+}
